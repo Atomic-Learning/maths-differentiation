@@ -1,22 +1,19 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "Maths: Differentiation",
+    "slug": "maths-differentiation",
+    "description": "Introduced differentiation as finding a function to describe the gradient of a function. Focuses on functions with one independent variable. Includes a description of common notations.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "maths",
+        "calculus"
     ],
-    "duration": 0,
+    "duration": 4,
     "prerequisites": [
-        "",
-        ""
+        "maths-functions"
     ],
     "related": [
-        "",
-        ""
+        "maths-integration"
     ]
 }
