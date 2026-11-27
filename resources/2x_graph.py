@@ -45,6 +45,6 @@ ax.set_ylim(-12, 12)
 ax.legend(loc='upper left', fontsize=LEGEND_SIZE, framealpha=0.95)
 
 plt.tight_layout()
-plt.savefig('2x graph.png', dpi=150, bbox_inches='tight', facecolor='white')
+plt.savefig('2x_graph.png', dpi=150, bbox_inches='tight', facecolor='white')
 print('Generated: 2x graph.png')
 plt.close()

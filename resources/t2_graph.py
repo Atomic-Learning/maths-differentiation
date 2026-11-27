@@ -73,6 +73,6 @@ ax.tick_params(axis='both', labelsize=TICK_SIZE)
 ax.legend(loc='upper left', fontsize=LEGEND_SIZE, framealpha=0.95)
 
 plt.tight_layout()
-plt.savefig('t2 graph.png', dpi=150, bbox_inches='tight', facecolor='white')
+plt.savefig('t2_graph.png', dpi=150, bbox_inches='tight', facecolor='white')
 print('Generated: t2 graph.png')
 plt.close()
