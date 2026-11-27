@@ -11,7 +11,7 @@
     ],
     "duration": 4,
     "prerequisites": [
-        "maths-functions"
+        "maths-function-notation"
     ],
     "related": [
         "maths-integration"
