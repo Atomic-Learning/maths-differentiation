@@ -21,3 +21,9 @@ The example above, we can see the derivative is a function of the independent va
 We can also see that, if we draw a tangent to the graph of the function at a particular point, the slope of that tangent line corresponds to the value of the derivative at that point. If we draw a right-angled triangle using the tangent line as the hypotenuse, the slope of the tangent line is given by the ratio of the vertical side to the horizontal side ($\frac{\Delta y}{\Delta x}$). This corresponds to the idea of the derivative as the rate of change of the function with respect to the independent variable.
 
 In the triangle we have drawn above, $\Delta y = 4$ and $\Delta x = 2$, so the slope of the tangent line is $\frac{\Delta y}{\Delta x} = \frac{4}{2} = 2$, which matches the value of the derivative at $t=1$.
+
+# Calculating the Derivative
+
+There are a variety of different rules than can be used to analytically calculate the derivative of a function. Which of these rules apply depends on the form of the function.
+
+There are also numerical methods for approximating the derivative of a function at a given point. These methods are particularly useful when the function is complex or not given in an explicit analytical form.
