@@ -10,11 +10,11 @@ If the function is denoted by $f(t)$, its derivative can be written as $f'(t)$ o
 
 If $f(x) = 2x$, then its derivative is $f'(x) = 2$ or $\frac{df}{dx} = 2$. This means that the slope of the function $2x$ at any point $x$ is $2$.
 
-![Graph of the function $f(x) = 2x$ and its derivative $f'(x) = 2$](2x_graph.png)
+![Graph of the function $f(x) = 2x$ and its derivative $f'(x) = 2$](resources/2x_graph.png)
 
 If $f(t) = t^2$, then its derivative is $f'(t) = 2t$ or $\frac{df}{dt} = 2t$. This means that the slope of the function $t^2$ at any point $t$ is $2t$.
 
-![Graph of the function $f(t) = t^2$ and its derivative $f'(t) = 2t$. Also shown is a tangent to the graph at $t=1$, which forms the hypotenuse of a right triangle with the slope $2t$ at that point $t=1$ and the base of length $2$](t2_graph.png)
+![Graph of the function $f(t) = t^2$ and its derivative $f'(t) = 2t$. Also shown is a tangent to the graph at $t=1$, which forms the hypotenuse of a right triangle with the slope $2t$ at that point $t=1$ and the base of length $2$](resources/t2_graph.png)
 
 The example above, we can see the derivative is a function of the independent variable $t$. 
 
