@@ -8,7 +8,7 @@ If the function is denoted by $f(t)$, its derivative can be written as $f'(t)$ o
 
 # Examples
 
-If $f(x) = 2x$, then its derivative is $f'(x) = 2$ or $\frac{df}{dx} = 2$. This means that the slope of the function $2x$ at any point $x$ is $2$.
+If $f(x) = 2x$, then its derivative is $f'(x) = 2$ or $\frac{df}{dx} = 2$. This means that the slope of the function $2x$ at any point $x$ is $2$. In this case the slope of $f(x)$ is constant, so its derivate is also constant.
 
 ![Graph of the function $f(x) = 2x$ and its derivative $f'(x) = 2$](resources/2x_graph.png)
 
